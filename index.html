@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ClimaFlex</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🌤️ Previsão do Tempo</h1>
+
+    <!-- Busca -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Digite a cidade...">
+      <button onclick="searchWeather()">Buscar</button>
+    </div>
+
+    <!-- Seleção de unidade -->
+    <div class="unit-selector">
+      <label>
+        <input type="radio" name="unit" value="celsius" checked> °C
+      </label>
+      <label>
+        <input type="radio" name="unit" value="fahrenheit"> °F
+      </label>
+      <label>
+        <input type="radio" name="unit" value="kelvin"> K
+      </label>
+    </div>
+
+    <!-- Resultado -->
+    <div id="weatherResult" class="weather-card">
+
+      <h2 id="cityName">---</h2>
+
+      <p class="temp">
+        <span id="currentTemp">--</span>
+      </p>
+
+      <div class="details">
+        <p>🌡️ Mínima: <span id="minTemp">--</span></p>
+        <p>🔥 Máxima: <span id="maxTemp">--</span></p>
+        <p>🌧️ Chuva: <span id="rainChance">--</span></p>
+      </div>
+
+    </div>
+
+    <!-- Mensagem de erro -->
+    <p id="errorMessage" class="error"></p>
+
+  </div>
+
+  <!-- JS -->
+  <script src="function.js"></script>
+
+</body>
+</html>
